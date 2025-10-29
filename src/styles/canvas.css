@@ -1,0 +1,111 @@
+.react-flow {
+  background-color: #f1f5f9;
+}
+
+.react-flow__node {
+  cursor: grab;
+}
+
+.react-flow__node:active {
+  cursor: grabbing;
+}
+
+.react-flow__handle {
+  width: 14px;
+  height: 14px;
+  border: 3px solid white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  transition: all 0.2s;
+}
+
+.react-flow__handle:hover {
+  width: 18px;
+  height: 18px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.4);
+}
+
+.react-flow__edge-path {
+  stroke-width: 3;
+  stroke: #64748b;
+}
+
+.react-flow__edge.selected .react-flow__edge-path {
+  stroke: #667eea;
+  stroke-width: 4;
+}
+
+.react-flow__edge:hover .react-flow__edge-path {
+  stroke: #475569;
+  stroke-width: 4;
+}
+
+.react-flow__minimap {
+  background-color: #e2e8f0;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.react-flow__minimap-node {
+  fill: #64748b;
+  stroke: #334155;
+  stroke-width: 2;
+}
+
+.react-flow__controls {
+  background-color: white;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.react-flow__controls-button {
+  background-color: white;
+  border: none;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: #1e293b;
+  font-weight: 600;
+}
+
+.react-flow__controls-button:hover {
+  background-color: #f8fafc;
+  color: #667eea;
+}
+
+.react-flow__controls-button svg {
+  fill: currentColor;
+}
+
+.react-flow__controls-button:last-child {
+  border-bottom: none;
+}
+
+/* Better background pattern visibility */
+.react-flow__background {
+  background-color: #f1f5f9;
+}
+
+/* Selected node styling */
+.react-flow__node.selected {
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.3);
+}
+
+/* Connection line styling */
+.react-flow__connectionline {
+  stroke: #667eea;
+  stroke-width: 3;
+}
+
+/* Edge button styling */
+.react-flow__edge-remove {
+  fill: #ef4444;
+  stroke: white;
+  stroke-width: 2;
+}
+
+.react-flow__edge-remove:hover {
+  fill: #dc2626;
+}
